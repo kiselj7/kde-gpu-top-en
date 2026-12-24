@@ -1,4 +1,44 @@
-<div align="center">
+# kde-gpu-top — English Localization
+
+English translation of the KDE Plasma 6 GPU monitor widget originally created by [haoyn231](https://github.com/haoyn231/kde-gpu-top).
+
+## About this version
+This repository contains the same functionality as the original `kde-gpu-top` v0.2.0, but with all user-facing strings, comments, and docstrings translated from Chinese to English. No functional changes were made.
+
+## Features
+- Zero-overhead GPU monitoring for AMD (amdgpu) and Intel (i915/xe) on KDE Plasma 6.
+- Panel display: GPU load, VRAM/GTT usage.
+- Popup: sensors (temperature, power, clocks, voltage), 60-second history graph, process list.
+- Direct kernel sysfs/hwmon/fdinfo reads — no external tools, no root required.
+- D3 suspend zero-wake protection.
+
+## Installation
+1. Download `kde-gpu-top-v0.2.0-en.tar.gz` from Releases.
+2. Extract to your Plasma plasmoids directory:
+   ```bash
+   mkdir -p ~/.local/share/plasma/plasmoids
+   tar -xzf kde-gpu-top-v0.2.0-en.tar.gz -C ~/.local/share/plasma/plasmoids
+   chmod +x ~/.local/share/plasma/plasmoids/org.hao.gputop/contents/scripts/gpu-topd.py
+3. Restart Plasma:
+bash
+systemctl --user restart plasma-plasmashell.service
+
+4. Add the widget: right-click desktop → "Add Widgets" → search "GPU Monitor".
+
+## Requirements
+* KDE Plasma 6 (Qt 6.5+)
+* python3 (standard library only)
+
+## Credits
+* Original author: haoyn231
+* License: MIT
+
+## Original project
+https://github.com/haoyn231/kde-gpu-top
+
+======================================================================================================
+
+  <div align="center">
   <h1 align="center">kde-gpu-top</h1>
   <p align="center">KDE Plasma 6 零负担多显卡面板监视器：支持 AMD / Intel（NVIDIA 接口预留），面板预览与弹窗切卡联动</p>
   <p align="center"><a href="README.en.md">English</a> | 中文</p>
