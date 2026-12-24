@@ -1,3 +1,6 @@
+<div align="center">
+  <h1 align="center">kde-gpu-top — English Localization</h1>
+   
 # kde-gpu-top — English Localization
 
 English translation of the KDE Plasma 6 GPU monitor widget originally created by [haoyn231](https://github.com/haoyn231/kde-gpu-top).
