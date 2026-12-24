@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "haoyn231"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Zero-overhead AMD / Intel / NVIDIA multi-GPU load and VRAM usage on panel; click to switch GPUs, sensors and process usage.",
+        "Description[en_GB]": "Zero-overhead multi-GPU (AMD / Intel / NVIDIA) load and VRAM monitor in the panel, with switcher, sensors and per-process usage in the popup",
+        "Icon": "utilities-system-monitor",
+        "Id": "org.hao.gputop",
+        "License": "MIT",
+        "Name": "GPU Monitor",
+        "Name[en_GB]": "GPU Monitor",
+        "Version": "0.2.0",
+        "Website": "https://github.com/haoyn231/kde-gpu-top"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

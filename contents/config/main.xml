@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Sampling interval (seconds). Also the daemon snapshot write interval. -->
+    <entry name="sampleInterval" type="Int">
+      <default>1</default>
+    </entry>
+    <!-- Stable ID of currently selected GPU (PCI address; empty string = auto-select first GPU) -->
+    <entry name="selectedGpuId" type="String">
+      <default></default>
+    </entry>
+    <!-- Max processes listed in popup -->
+    <entry name="maxProcesses" type="Int">
+      <default>12</default>
+    </entry>
+    <!-- Default sort column: vram / gfx / name -->
+    <entry name="sortKey" type="String">
+      <default>vram</default>
+    </entry>
+    <!-- Panel VRAM display mode: percent / absolute -->
+    <entry name="vramUnit" type="String">
+      <default>percent</default>
+    </entry>
+    <entry name="showIcon" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showLoad" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showVram" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showLabels" type="Bool">
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
