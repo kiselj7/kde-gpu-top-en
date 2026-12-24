@@ -3,9 +3,11 @@
 English translation of the KDE Plasma 6 GPU monitor widget originally created by [haoyn231](https://github.com/haoyn231/kde-gpu-top).
 
 <h1 align="center">About this version</h1>
+
 This repository contains the same functionality as the original `kde-gpu-top` v0.2.0, but with all user-facing strings, comments, and docstrings translated from Chinese to English. No functional changes were made.
 
 <h1 align="center">Features</h1>
+
 - Zero-overhead GPU monitoring for AMD (amdgpu) and Intel (i915/xe) on KDE Plasma 6.
 - Panel display: GPU load, VRAM/GTT usage.
 - Popup: sensors (temperature, power, clocks, voltage), 60-second history graph, process list.
@@ -13,6 +15,7 @@ This repository contains the same functionality as the original `kde-gpu-top` v0
 - D3 suspend zero-wake protection.
 
 <h1 align="center">Installation</h1>
+
 1. Download `kde-gpu-top-v0.2.0-en.tar.gz` from Releases.
 2. Extract to your Plasma plasmoids directory:
    ```bash
@@ -26,10 +29,12 @@ systemctl --user restart plasma-plasmashell.service
 4. Add the widget: right-click desktop → "Add Widgets" → search "GPU Monitor".
 
 <h1 align="center">Requirements</h1>
+
 * KDE Plasma 6 (Qt 6.5+)
 * python3 (standard library only)
 
 <h1 align="center">Credits</h1>
+
 * Original author: haoyn231
 * License: MIT
 
