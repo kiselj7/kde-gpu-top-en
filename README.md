@@ -2,6 +2,8 @@
 
 English translation of the KDE Plasma 6 GPU monitor widget originally created by [haoyn231](https://github.com/haoyn231/kde-gpu-top).
 
+![English UI](kde-gpu-top-v0.2.0-en1.jpg)
+
 <h1 align="center">About this version</h1>
 
 This repository contains the same functionality as the original `kde-gpu-top` v0.2.0, but with all user-facing strings, comments, and docstrings translated from Chinese to English. No functional changes were made.
